@@ -1,0 +1,6 @@
+*.bak
+*.lck
+*-cache/
+.DS_Store
+build/
+sdkconfig
